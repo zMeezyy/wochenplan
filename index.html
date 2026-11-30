@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wochenplan">
+<meta name="theme-color" content="#0f1115">
+<title>Wochenplan</title>
+<!-- Gleiches Aussehen wie Live-Seite/index.html (Mac). Breit = Woche, schmal (iPhone) = ein Tag.
+     Daten: daten.json, schreibt Skripte/Wochenplan/web_hochladen.sh alle 5 Min. -->
+<style>
+:root{--bg:#0f1115;--col:#161a21;--today:#1e2530;--line:#262b34;--txt:#e8eaee;--mut:#8a93a3;
+--fest:#5b8def;--einmal:#c77dff;--training:#3ecf8e;--essen:#f2a541;--aufgabe:#9aa3b2;--weg:#4a5568;--now:#ff3b30}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--txt);font:13px -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
+#top{position:absolute;top:calc(env(safe-area-inset-top) + 10px);left:24px;right:24px;display:flex;align-items:center;gap:14px;font-size:11px;color:var(--mut)}
+#legend{display:flex;gap:14px;flex-wrap:wrap}
+#legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+#foot{margin-left:auto;white-space:nowrap}
+#wrap{position:absolute;top:calc(env(safe-area-inset-top) + 36px);bottom:calc(env(safe-area-inset-bottom) + 14px);left:24px;right:24px;display:flex;flex-direction:column}
+#head{display:grid;gap:6px;margin-bottom:6px}
+#head div{text-align:center;font-weight:600;color:var(--mut);padding:4px 0;border-radius:6px}
+#head div.today{color:#fff;background:var(--fest)}
+#head small{display:block;font-weight:500;font-size:10px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.9}
+#grid{flex:1;display:grid;gap:6px;position:relative}
+#head,#grid{grid-template-columns:44px repeat(var(--n),1fr)}
+.hours{position:relative}
+.hours span{position:absolute;right:6px;transform:translateY(-50%);color:var(--mut);font-size:11px}
+.day{position:relative;background:var(--col);border-radius:8px;overflow:hidden}
+.day.today{background:var(--today);outline:2px solid var(--fest)}
+.hl{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.ev{position:absolute;left:4px;right:22px;border-radius:5px;padding:2px 5px;font-size:11.5px;line-height:1.2;overflow:hidden;color:#fff}
+.ev b{font-weight:600;margin-right:4px}
+.meal{position:absolute;right:3px;width:16px;border-radius:4px;background:var(--essen);font-size:9px;text-align:center;color:#111;overflow:hidden}
+.meal.wide{left:4px;right:22px;width:auto;text-align:left;padding:0 5px;font-size:10px;line-height:12px;min-height:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pn{position:absolute;bottom:3px;left:4px;right:4px;font-size:9.5px;line-height:1.2;color:var(--mut);z-index:4}
+.now{position:absolute;left:0;right:0;height:2px;background:var(--now);z-index:5}
+.now::before{content:"";position:absolute;left:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--now)}
+#nav{display:none}
+/* iPhone: ein Tag */
+body.eins #wrap{left:10px;right:10px}
+body.eins #top{left:12px;right:12px}
+body.eins #legend{display:none}
+body.eins #head div{font-size:15px;padding:6px 0}
+body.eins .ev{font-size:13px;right:26px}
+body.eins .meal.wide{font-size:11.5px;line-height:14px;min-height:14px}
+body.eins #nav{display:flex;gap:8px}
+#nav button{background:var(--col);color:var(--txt);border:0;border-radius:8px;font:600 15px -apple-system,sans-serif;padding:4px 14px}
+#leer{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:15px}
+</style></head><body>
+<div id="top"><div id="legend"></div><div id="nav"><button id="zur">‹</button><button id="heute">Heute</button><button id="vor">›</button></div><div id="foot"></div></div>
+<div id="wrap"><div id="head"></div><div id="grid"></div></div>
+<div id="leer">Lade Wochenplan …</div>
+<script>
+const names=['Mo','Di','Mi','Do','Fr','Sa','So'], lang=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
+let D=null, versatz=0; // versatz = Tage ab heute (nur iPhone)
+const iso=(d)=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function tagDaten(d){const k=iso(d);return (D&&D.tage.find(t=>t.iso===k))||{iso:k,datum:d.getDate()+'.'+(d.getMonth()+1)+'.',termine:[],ganztag:[],passtNicht:[]}}
+function malen(){
+ if(!D)return;
+ const eins=window.innerWidth<700; document.body.classList.toggle('eins',eins);
+ const START=eins?7:6, END=eins?23:24;
+ const T=(s)=>{const[h,m]=s.split(':').map(Number);return Math.min(Math.max(h+m/60,START),END)};
+ const pct=(t)=>((t-START)/(END-START)*100);
+ const jetzt=new Date(); const heuteIso=iso(jetzt);
+ let tage;
+ if(eins){tage=[plus(jetzt,versatz)]}
+ else{const wt=(jetzt.getDay()+6)%7;const mo=plus(jetzt,-wt);tage=[0,1,2,3,4,5,6].map(i=>plus(mo,i))}
+ document.documentElement.style.setProperty('--n',tage.length);
+ document.getElementById('head').innerHTML='<div></div>'+tage.map(d=>{const t=tagDaten(d);const wt=(d.getDay()+6)%7;const g=(t.ganztag||[]).map(x=>x.titel||x).join(' · ');
+  return `<div class="${iso(d)===heuteIso?'today':''}">${eins?lang[wt]:names[wt]} ${t.datum}${g?`<small>${g}</small>`:''}</div>`}).join('');
+ let hours='<div class="hours">';for(let h=START+(START%2);h<=END;h+=2)hours+=`<span style="top:${pct(h)}%">${h}:00</span>`;hours+='</div>';
+ let cols='';
+ tage.forEach(d=>{const t=tagDaten(d);const heute=iso(d)===heuteIso;
+  let c=`<div class="day ${heute?'today':''}">`;
+  for(let h=START+1;h<END;h++)c+=`<div class="hl" style="top:${pct(h)}%"></div>`;
+  const evs=(t.termine||[]).filter(e=>e.art!=='essen'), meals=(t.termine||[]).filter(e=>e.art==='essen');
+  evs.forEach(e=>{c+=`<div class="ev" style="top:${pct(T(e.von))}%;height:${pct(T(e.bis))-pct(T(e.von))}%;background:var(--${e.art})"><b>${e.von}</b>${e.titel}</div>`});
+  meals.forEach(m=>{const a=T(m.von),b=T(m.bis);const clash=evs.some(e=>T(e.von)<b&&T(e.bis)>a);const tit=m.titel+(m.verschoben?' ↷':'');
+   c+=`<div class="meal ${clash?'':'wide'}" style="top:${pct(a)}%;height:${Math.max(pct(b)-pct(a),1.3)}%">${clash?'🍽':m.von+' '+tit}</div>`});
+  if((t.passtNicht||[]).length)c+=`<div class="pn">passt heute nicht: ${t.passtNicht.join(', ')}</div>`;
+  const h=jetzt.getHours()+jetzt.getMinutes()/60;
+  if(heute&&h>=START&&h<=END)c+=`<div class="now" style="top:${pct(h)}%"></div>`;
+  c+='</div>';cols+=c});
+ document.getElementById('grid').innerHTML=hours+cols;
+ document.getElementById('foot').textContent='Stand: '+D.stand;
+}
+async function laden(){
+ try{const r=await fetch('daten.json?t='+Date.now(),{cache:'no-store'});D=await r.json();document.getElementById('leer').style.display='none'}
+ catch(e){if(!D){const l=document.getElementById('leer');l.style.display='flex';l.textContent='Wochenplan konnte nicht geladen werden.'}}
+ malen();
+}
+document.getElementById('legend').innerHTML=[['fest','Fest'],['einmal','Einmalig'],['training','Training'],['essen','Essen'],['aufgabe','Aufgabe'],['weg','Weg']].map(([k,l])=>`<span><i style="background:var(--${k})"></i>${l}</span>`).join('');
+document.getElementById('zur').onclick=()=>{versatz--;malen()};
+document.getElementById('vor').onclick=()=>{versatz++;malen()};
+document.getElementById('heute').onclick=()=>{versatz=0;malen()};
+let x0=null;document.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+document.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60){versatz+=dx<0?1:-1;malen()}},{passive:true});
+window.addEventListener('resize',malen);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){versatz=0;laden()}}); // beim Zurückkehren: heute + neue Daten
+laden(); setInterval(laden,5*60*1000); setInterval(malen,60*1000);
+</script></body></html>

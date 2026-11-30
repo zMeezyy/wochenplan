@@ -1,0 +1,369 @@
+{
+ "stand": "Mo 16:42",
+ "tage": [
+  {
+   "datum": "30.11.",
+   "ganztag": [],
+   "iso": "2026-11-30",
+   "name": "Mo",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "07:45",
+     "titel": "🥣 Overnight Oats Beeren mit Quark und C…",
+     "von": "07:30"
+    },
+    {
+     "art": "weg",
+     "bis": "08:00",
+     "titel": "Weg",
+     "von": "07:30"
+    },
+    {
+     "art": "fest",
+     "bis": "10:00",
+     "titel": "Tutorium Einführung in die Soziologie",
+     "von": "08:00"
+    },
+    {
+     "art": "essen",
+     "bis": "10:15",
+     "titel": "🍎 2 Eier aus dem Eierkocher und 1 Apfel",
+     "von": "10:00"
+    },
+    {
+     "art": "fest",
+     "bis": "11:45",
+     "titel": "Einführung in die Soziologie",
+     "von": "10:15"
+    },
+    {
+     "art": "fest",
+     "bis": "13:45",
+     "titel": "Sozialstrukturanalyse",
+     "von": "12:15"
+    },
+    {
+     "art": "essen",
+     "bis": "12:45",
+     "titel": "🍽 Thunfisch-Ei-Reis mit TK-Gemüse",
+     "von": "12:30"
+    },
+    {
+     "art": "essen",
+     "bis": "16:45",
+     "titel": "🥤 Shake Apfel-Zimt mit Erdnussbutter",
+     "von": "16:30"
+    },
+    {
+     "art": "essen",
+     "bis": "18:45",
+     "titel": "🥤 Isoclear-Shake mit Wasser",
+     "von": "18:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:00",
+     "titel": "🍲 Airfryer-Bratkartoffeln mit Eiern und…",
+     "von": "20:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:05",
+     "titel": "🧊 Reis für Di-Mittag kochen",
+     "von": "21:00"
+    }
+   ]
+  },
+  {
+   "datum": "1.12.",
+   "ganztag": [],
+   "iso": "2026-12-01",
+   "name": "Di",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "07:45",
+     "titel": "🥣 Overnight Oats Beeren mit Skyr",
+     "von": "07:30"
+    },
+    {
+     "art": "essen",
+     "bis": "10:15",
+     "titel": "🍎 Toast mit Honig und Banane",
+     "von": "10:00"
+    },
+    {
+     "art": "essen",
+     "bis": "13:00",
+     "titel": "🍽 Reis mit Rührei und Gouda",
+     "von": "12:30"
+    },
+    {
+     "art": "essen",
+     "bis": "14:45",
+     "titel": "🍎 Skyr mit Apfel und Honig",
+     "von": "14:30"
+    },
+    {
+     "art": "essen",
+     "bis": "16:45",
+     "titel": "🥤 Masse-Shake Banane-Hafer",
+     "von": "16:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:00",
+     "titel": "🍲 Hähnchen mit Erbsen in Kräuter-Frisch…",
+     "von": "20:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:30",
+     "titel": "🧊 Oats Banane mit Skyr für Mi ansetzen …",
+     "von": "21:15"
+    }
+   ]
+  },
+  {
+   "datum": "2.12.",
+   "ganztag": [],
+   "iso": "2026-12-02",
+   "name": "Mi",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "07:45",
+     "titel": "🥣 Overnight Oats Banane mit Skyr",
+     "von": "07:30"
+    },
+    {
+     "art": "weg",
+     "bis": "08:15",
+     "titel": "Weg",
+     "von": "07:45"
+    },
+    {
+     "art": "fest",
+     "bis": "09:45",
+     "titel": "Mathe 1",
+     "von": "08:15"
+    },
+    {
+     "art": "essen",
+     "bis": "10:15",
+     "titel": "🍎 Mandarinen",
+     "von": "10:00"
+    },
+    {
+     "art": "weg",
+     "bis": "12:45",
+     "titel": "Weg",
+     "von": "12:15"
+    },
+    {
+     "art": "essen",
+     "bis": "13:00",
+     "titel": "🍽 Hähnchen mit Erbsen in Kräuter-Frisch…",
+     "von": "12:30"
+    },
+    {
+     "art": "fest",
+     "bis": "13:45",
+     "titel": "Statistik 1",
+     "von": "12:45"
+    },
+    {
+     "art": "fest",
+     "bis": "17:45",
+     "titel": "Informatik",
+     "von": "14:15"
+    },
+    {
+     "art": "essen",
+     "bis": "18:00",
+     "titel": "🍎 Toast mit Honig und Banane",
+     "verschoben": true,
+     "von": "17:45"
+    },
+    {
+     "art": "essen",
+     "bis": "18:15",
+     "titel": "🥤 Shake Apfel-Zimt mit Erdnussbutter",
+     "verschoben": true,
+     "von": "18:00"
+    },
+    {
+     "art": "essen",
+     "bis": "21:00",
+     "titel": "🍲 Rinderhack in Tomatensoße mit Reis",
+     "von": "20:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:30",
+     "titel": "🧊 Oats Banane mit Skyr für Do ansetzen …",
+     "von": "21:15"
+    }
+   ]
+  },
+  {
+   "datum": "3.12.",
+   "ganztag": [],
+   "iso": "2026-12-03",
+   "name": "Do",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "07:45",
+     "titel": "🥣 Overnight Oats Banane mit Skyr",
+     "von": "07:30"
+    },
+    {
+     "art": "essen",
+     "bis": "10:15",
+     "titel": "🍎 Toast mit Honig und Banane",
+     "von": "10:00"
+    },
+    {
+     "art": "essen",
+     "bis": "13:00",
+     "titel": "🍽 Rinderhack in Tomatensoße mit Reis",
+     "von": "12:30"
+    },
+    {
+     "art": "fest",
+     "bis": "15:45",
+     "titel": "Statistik 1 (Zoom)",
+     "von": "14:15"
+    },
+    {
+     "art": "essen",
+     "bis": "16:00",
+     "titel": "🍎 Mandarinen und Toast mit Honig",
+     "verschoben": true,
+     "von": "15:45"
+    },
+    {
+     "art": "essen",
+     "bis": "16:45",
+     "titel": "🥤 Masse-Shake Banane-Hafer",
+     "von": "16:30"
+    },
+    {
+     "art": "essen",
+     "bis": "18:45",
+     "titel": "🥤 Isoclear-Shake",
+     "von": "18:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:00",
+     "titel": "🍲 Kräuter-Pute aus der Pfanne mit Reis",
+     "von": "20:30"
+    },
+    {
+     "art": "essen",
+     "bis": "21:30",
+     "titel": "🧊 Oats Banane mit Skyr für Fr ansetzen …",
+     "von": "21:15"
+    }
+   ]
+  },
+  {
+   "datum": "4.12.",
+   "ganztag": [],
+   "iso": "2026-12-04",
+   "name": "Fr",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "07:45",
+     "titel": "🥣 Overnight Oats Banane mit Skyr",
+     "von": "07:30"
+    },
+    {
+     "art": "fest",
+     "bis": "12:15",
+     "titel": "Mathe 1 (Zoom)",
+     "von": "10:00"
+    },
+    {
+     "art": "fest",
+     "bis": "12:44",
+     "titel": "Los zum Zug (Zug 12:44)",
+     "von": "12:15"
+    },
+    {
+     "art": "essen",
+     "bis": "12:59",
+     "titel": "🍎 2 Eier aus dem Eierkocher und 1 Apfel",
+     "verschoben": true,
+     "von": "12:44"
+    },
+    {
+     "art": "essen",
+     "bis": "13:14",
+     "titel": "🥤 Mini-Shake vor der Abfahrt",
+     "verschoben": true,
+     "von": "12:59"
+    },
+    {
+     "art": "essen",
+     "bis": "14:00",
+     "titel": "🚆 Kräuter-Pute aus der Pfanne mit Reis",
+     "von": "13:30"
+    },
+    {
+     "art": "essen",
+     "bis": "16:30",
+     "titel": "🚆 Käse-Sandwiches und Cashews für den Z…",
+     "von": "16:00"
+    }
+   ]
+  },
+  {
+   "datum": "5.12.",
+   "ganztag": [],
+   "iso": "2026-12-05",
+   "name": "Sa",
+   "passtNicht": [],
+   "termine": []
+  },
+  {
+   "datum": "6.12.",
+   "ganztag": [
+    {
+     "art": "feiertag",
+     "titel": "2. Advent"
+    },
+    {
+     "art": "feiertag",
+     "titel": "Nikolaus"
+    }
+   ],
+   "iso": "2026-12-06",
+   "name": "So",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "essen",
+     "bis": "21:15",
+     "titel": "🍎 Skyr mit Honig und Haferflocken",
+     "von": "21:00"
+    },
+    {
+     "art": "essen",
+     "bis": "21:30",
+     "titel": "🧊 Oats Banane mit Skyr für Mo ansetzen …",
+     "von": "21:15"
+    }
+   ]
+  }
+ ]
+}
