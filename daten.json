@@ -1,5 +1,5 @@
 {
- "stand": "Di 01:17",
+ "stand": "Di 11:39",
  "tage": [
   {
    "datum": "30.11.",
@@ -49,6 +49,12 @@
      "bis": "12:45",
      "titel": "🍽 Thunfisch-Ei-Reis mit TK-Gemüse",
      "von": "12:30"
+    },
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Kraft A (zuhause)",
+     "von": "15:00"
     },
     {
      "art": "essen",
@@ -106,6 +112,12 @@
      "bis": "14:45",
      "titel": "🍎 Skyr mit Apfel und Honig",
      "von": "14:30"
+    },
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Athletik (zuhause)",
+     "von": "15:00"
     },
     {
      "art": "essen",
@@ -197,6 +209,12 @@
      "von": "18:00"
     },
     {
+     "art": "training",
+     "bis": "19:20",
+     "titel": "Training Kraft B (zuhause)",
+     "von": "18:30"
+    },
+    {
      "art": "essen",
      "bis": "21:00",
      "titel": "🍲 Rinderhack in Tomatensoße mit Reis",
@@ -249,10 +267,17 @@
      "von": "15:45"
     },
     {
+     "art": "training",
+     "bis": "17:05",
+     "titel": "Training Athletik (zuhause)",
+     "von": "16:15"
+    },
+    {
      "art": "essen",
-     "bis": "16:45",
+     "bis": "17:20",
      "titel": "🥤 Masse-Shake Banane-Hafer",
-     "von": "16:30"
+     "verschoben": true,
+     "von": "17:05"
     },
     {
      "art": "essen",
@@ -323,6 +348,12 @@
      "art": "essen",
      "bis": "16:30",
      "titel": "🚆 Käse-Sandwiches und Cashews für den Z…",
+     "von": "16:00"
+    },
+    {
+     "art": "training",
+     "bis": "17:00",
+     "titel": "Training Studio (Zeit flexibel)",
      "von": "16:00"
     }
    ]
@@ -419,6 +450,12 @@
      "bis": "14:45",
      "titel": "🍎 Mandarinen",
      "von": "14:30"
+    },
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Kraft A (zuhause)",
+     "von": "15:00"
     },
     {
      "art": "essen",
