@@ -1,5 +1,5 @@
 {
- "stand": "Di 11:39",
+ "stand": "Mi 07:09",
  "tage": [
   {
    "datum": "30.11.",
@@ -480,6 +480,21 @@
      "bis": "21:30",
      "titel": "🧊 Oats für Di ansetzen",
      "von": "21:15"
+    }
+   ]
+  },
+  {
+   "datum": "8.12.",
+   "ganztag": [],
+   "iso": "2026-12-08",
+   "name": "Di",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Athletik (zuhause)",
+     "von": "15:00"
     }
    ]
   }
