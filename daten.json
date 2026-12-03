@@ -1,5 +1,5 @@
 {
- "stand": "Mi 07:09",
+ "stand": "Do 03:31",
  "tage": [
   {
    "datum": "30.11.",
@@ -495,6 +495,51 @@
      "bis": "15:50",
      "titel": "Training Athletik (zuhause)",
      "von": "15:00"
+    }
+   ]
+  },
+  {
+   "datum": "9.12.",
+   "ganztag": [],
+   "iso": "2026-12-09",
+   "name": "Mi",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "weg",
+     "bis": "08:15",
+     "titel": "Weg",
+     "von": "07:45"
+    },
+    {
+     "art": "fest",
+     "bis": "09:45",
+     "titel": "Mathe 1",
+     "von": "08:15"
+    },
+    {
+     "art": "weg",
+     "bis": "12:45",
+     "titel": "Weg",
+     "von": "12:15"
+    },
+    {
+     "art": "fest",
+     "bis": "13:45",
+     "titel": "Statistik 1",
+     "von": "12:45"
+    },
+    {
+     "art": "fest",
+     "bis": "17:45",
+     "titel": "Informatik",
+     "von": "14:15"
+    },
+    {
+     "art": "training",
+     "bis": "19:20",
+     "titel": "Training Kraft B (zuhause)",
+     "von": "18:30"
     }
    ]
   }
