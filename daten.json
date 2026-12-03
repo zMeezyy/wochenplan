@@ -1,5 +1,5 @@
 {
- "stand": "Do 03:31",
+ "stand": "Do 16:31",
  "tage": [
   {
    "datum": "30.11.",
@@ -307,6 +307,12 @@
    "passtNicht": [],
    "termine": [
     {
+     "art": "fest",
+     "bis": "07:35",
+     "titel": "Morgenroutine",
+     "von": "07:15"
+    },
+    {
      "art": "essen",
      "bis": "07:45",
      "titel": "🥣 Overnight Oats Banane mit Skyr",
@@ -364,7 +370,14 @@
    "iso": "2026-12-05",
    "name": "Sa",
    "passtNicht": [],
-   "termine": []
+   "termine": [
+    {
+     "art": "fest",
+     "bis": "08:35",
+     "titel": "Morgenroutine",
+     "von": "08:15"
+    }
+   ]
   },
   {
    "datum": "6.12.",
@@ -383,6 +396,12 @@
    "passtNicht": [],
    "termine": [
     {
+     "art": "fest",
+     "bis": "08:35",
+     "titel": "Morgenroutine",
+     "von": "08:15"
+    },
+    {
      "art": "essen",
      "bis": "21:15",
      "titel": "🍎 Skyr mit Honig und Haferflocken",
@@ -393,6 +412,12 @@
      "bis": "21:30",
      "titel": "🧊 Oats Banane mit Skyr für Mo ansetzen …",
      "von": "21:15"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker auf 06:25 stellen",
+     "von": "22:00"
     }
    ]
   },
@@ -403,6 +428,12 @@
    "name": "Mo",
    "passtNicht": [],
    "termine": [
+    {
+     "art": "fest",
+     "bis": "07:00",
+     "titel": "Morgenroutine",
+     "von": "06:40"
+    },
     {
      "art": "essen",
      "bis": "07:45",
@@ -480,6 +511,12 @@
      "bis": "21:30",
      "titel": "🧊 Oats für Di ansetzen",
      "von": "21:15"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
+     "von": "22:00"
     }
    ]
   },
@@ -491,10 +528,22 @@
    "passtNicht": [],
    "termine": [
     {
+     "art": "fest",
+     "bis": "07:35",
+     "titel": "Morgenroutine",
+     "von": "07:15"
+    },
+    {
      "art": "training",
      "bis": "15:50",
      "titel": "Training Athletik (zuhause)",
      "von": "15:00"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker auf 06:40 stellen",
+     "von": "22:00"
     }
    ]
   },
@@ -505,6 +554,12 @@
    "name": "Mi",
    "passtNicht": [],
    "termine": [
+    {
+     "art": "fest",
+     "bis": "07:15",
+     "titel": "Morgenroutine",
+     "von": "06:55"
+    },
     {
      "art": "weg",
      "bis": "08:15",
@@ -540,6 +595,12 @@
      "bis": "19:20",
      "titel": "Training Kraft B (zuhause)",
      "von": "18:30"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
+     "von": "22:00"
     }
    ]
   }
