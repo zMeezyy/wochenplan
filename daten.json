@@ -1,5 +1,5 @@
 {
- "stand": "Do 17:51",
+ "stand": "Do 18:06",
  "tage": [
   {
    "datum": "30.11.",
@@ -320,12 +320,6 @@
     },
     {
      "art": "fest",
-     "bis": "10:30",
-     "titel": "Paprika- und Knoblauchgewürz kaufen",
-     "von": "10:00"
-    },
-    {
-     "art": "fest",
      "bis": "12:15",
      "titel": "Mathe 1 (Zoom)",
      "von": "10:00"
@@ -367,6 +361,12 @@
      "titel": "🥤 Shake Apfel-Zimt mit Erdnussbutter",
      "verschoben": true,
      "von": "17:00"
+    },
+    {
+     "art": "fest",
+     "bis": "18:00",
+     "titel": "Paprika- und Knoblauchgewürz kaufen",
+     "von": "17:30"
     },
     {
      "art": "essen",
