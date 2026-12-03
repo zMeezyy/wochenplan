@@ -10,7 +10,7 @@
      Daten: daten.json, schreibt Skripte/Wochenplan/web_hochladen.sh alle 5 Min. -->
 <style>
 :root{--bg:#0f1115;--col:#161a21;--today:#1e2530;--line:#262b34;--txt:#e8eaee;--mut:#8a93a3;
---fest:#5b8def;--einmal:#c77dff;--training:#3ecf8e;--essen:#f2a541;--aufgabe:#9aa3b2;--weg:#4a5568;--now:#ff3b30}
+--fest:#5b8def;--einmal:#c77dff;--training:#3ecf8e;--routine:#4fd1c5;--essen:#f2a541;--aufgabe:#9aa3b2;--weg:#4a5568;--now:#ff3b30}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:var(--bg);color:var(--txt);font:13px -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
 #top{position:absolute;top:calc(env(safe-area-inset-top) + 10px);left:24px;right:24px;display:flex;align-items:center;gap:14px;font-size:11px;color:var(--mut)}
@@ -91,7 +91,7 @@ async function laden(){
  catch(e){if(!D){const l=document.getElementById('leer');l.style.display='flex';l.textContent='Wochenplan konnte nicht geladen werden.'}}
  malen();
 }
-document.getElementById('legend').innerHTML=[['fest','Fest'],['einmal','Einmalig'],['training','Training'],['essen','Essen'],['aufgabe','Aufgabe'],['weg','Weg']].map(([k,l])=>`<span><i style="background:var(--${k})"></i>${l}</span>`).join('');
+document.getElementById('legend').innerHTML=[['fest','Fest'],['einmal','Einmalig'],['training','Training'],['routine','Morgenroutine'],['essen','Essen'],['aufgabe','Aufgabe'],['weg','Weg']].map(([k,l])=>`<span><i style="background:var(--${k})"></i>${l}</span>`).join('');
 document.getElementById('zur').onclick=()=>{versatz--;malen()};
 document.getElementById('vor').onclick=()=>{versatz++;malen()};
 document.getElementById('heute').onclick=()=>{versatz=0;malen()};

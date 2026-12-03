@@ -1,5 +1,5 @@
 {
- "stand": "Do 16:31",
+ "stand": "Do 16:36",
  "tage": [
   {
    "datum": "30.11.",
@@ -307,7 +307,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "07:35",
      "titel": "Morgenroutine",
      "von": "07:15"
@@ -372,7 +372,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "08:35",
      "titel": "Morgenroutine",
      "von": "08:15"
@@ -396,7 +396,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "08:35",
      "titel": "Morgenroutine",
      "von": "08:15"
@@ -429,7 +429,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "07:00",
      "titel": "Morgenroutine",
      "von": "06:40"
@@ -528,7 +528,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "07:35",
      "titel": "Morgenroutine",
      "von": "07:15"
@@ -555,7 +555,7 @@
    "passtNicht": [],
    "termine": [
     {
-     "art": "fest",
+     "art": "routine",
      "bis": "07:15",
      "titel": "Morgenroutine",
      "von": "06:55"
