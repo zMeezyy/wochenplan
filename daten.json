@@ -1,5 +1,5 @@
 {
- "stand": "Do 18:06",
+ "stand": "Fr 00:02",
  "tage": [
   {
    "datum": "30.11.",
@@ -679,6 +679,33 @@
      "bis": "22:05",
      "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "10.12.",
+   "ganztag": [],
+   "iso": "2026-12-10",
+   "name": "Do",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:35",
+     "titel": "Morgenroutine",
+     "von": "07:15"
+    },
+    {
+     "art": "fest",
+     "bis": "15:45",
+     "titel": "Statistik 1 (Zoom)",
+     "von": "14:15"
+    },
+    {
+     "art": "training",
+     "bis": "17:05",
+     "titel": "Training Athletik (zuhause)",
+     "von": "16:15"
     }
    ]
   }
