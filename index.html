@@ -36,50 +36,62 @@ html,body{height:100%;background:var(--bg);color:var(--txt);font:13px -apple-sys
 .pn{position:absolute;bottom:3px;left:4px;right:4px;font-size:9.5px;line-height:1.2;color:var(--mut);z-index:4}
 .now{position:absolute;left:0;right:0;height:2px;background:var(--now);z-index:5}
 .now::before{content:"";position:absolute;left:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--now)}
-#nav{display:none}
+#nav{display:flex;gap:8px}
+#nav .dayonly{display:none} body.tag #nav .dayonly{display:inline-block}
+#legend span{cursor:pointer;padding:3px 7px;border-radius:6px;background:var(--col);white-space:nowrap}
+#legend span.aus{opacity:.35;text-decoration:line-through}
+#nav button.an{background:var(--fest);color:#fff}
 /* iPhone: ein Tag */
 body.eins #wrap{left:10px;right:10px}
 body.eins #top{left:12px;right:12px}
-body.eins #legend{display:none}
+body.eins #top{flex-wrap:wrap;row-gap:6px}
+body.eins #legend{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:6px;-webkit-overflow-scrolling:touch}
+body.eins #wrap{top:calc(env(safe-area-inset-top) + 78px)}
 body.eins #head div{font-size:15px;padding:6px 0}
 body.eins .ev{font-size:13px;right:26px}
 body.eins .meal.wide{font-size:11.5px;line-height:14px;min-height:14px}
-body.eins #nav{display:flex;gap:8px}
-#nav button{background:var(--col);color:var(--txt);border:0;border-radius:8px;font:600 15px -apple-system,sans-serif;padding:4px 14px}
+#nav button{background:var(--col);color:var(--txt);border:0;border-radius:8px;font:600 14px -apple-system,sans-serif;padding:4px 12px}
 #leer{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:15px}
 </style></head><body>
-<div id="top"><div id="legend"></div><div id="nav"><button id="zur">‹</button><button id="heute">Heute</button><button id="vor">›</button></div><div id="foot"></div></div>
+<div id="top"><div id="legend"></div><div id="nav"><button id="vTag">Tag</button><button id="vWoche">Woche</button><button id="zur" class="dayonly">‹</button><button id="heute" class="dayonly">Heute</button><button id="vor" class="dayonly">›</button></div><div id="foot"></div></div>
 <div id="wrap"><div id="head"></div><div id="grid"></div></div>
 <div id="leer">Lade Wochenplan …</div>
 <script>
 const names=['Mo','Di','Mi','Do','Fr','Sa','So'], lang=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
-let D=null, versatz=0; // versatz = Tage ab heute (nur iPhone)
+let D=null, versatz=0; // versatz = Tage ab heute (Tagesansicht)
+// Auswahl merken (nur auf diesem Gerät)
+const merk=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('wp_'+k));localStorage.setItem('wp_'+k,JSON.stringify(v))}catch(e){return null}};
+let ansicht=merk('ansicht'); // 'tag' | 'woche' | null = automatisch
+let aus=new Set(merk('aus')||[]); // ausgeblendete Arten
 const iso=(d)=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 function tagDaten(d){const k=iso(d);return (D&&D.tage.find(t=>t.iso===k))||{iso:k,datum:d.getDate()+'.'+(d.getMonth()+1)+'.',termine:[],ganztag:[],passtNicht:[]}}
 function malen(){
  if(!D)return;
  const eins=window.innerWidth<700; document.body.classList.toggle('eins',eins);
- const START=eins?6:6, END=eins?23:24;
+ const tagAnsicht=(ansicht||(eins?'tag':'woche'))==='tag'; document.body.classList.toggle('tag',tagAnsicht);
+ document.getElementById('vTag').classList.toggle('an',tagAnsicht); document.getElementById('vWoche').classList.toggle('an',!tagAnsicht);
+ const START=6, END=tagAnsicht?23:24;
  const T=(s)=>{const[h,m]=s.split(':').map(Number);return Math.min(Math.max(h+m/60,START),END)};
  const pct=(t)=>((t-START)/(END-START)*100);
  const jetzt=new Date(); const heuteIso=iso(jetzt);
  let tage;
- if(eins){tage=[plus(jetzt,versatz)]}
+ if(tagAnsicht){tage=[plus(jetzt,versatz)]}
  else{const wt=(jetzt.getDay()+6)%7;const mo=plus(jetzt,-wt);tage=[0,1,2,3,4,5,6].map(i=>plus(mo,i))}
  document.documentElement.style.setProperty('--n',tage.length);
  document.getElementById('head').innerHTML='<div></div>'+tage.map(d=>{const t=tagDaten(d);const wt=(d.getDay()+6)%7;const g=(t.ganztag||[]).map(x=>x.titel||x).join(' · ');
-  return `<div class="${iso(d)===heuteIso?'today':''}">${eins?lang[wt]:names[wt]} ${t.datum}${g?`<small>${g}</small>`:''}</div>`}).join('');
+  return `<div class="${iso(d)===heuteIso?'today':''}">${tagAnsicht?lang[wt]:names[wt]} ${t.datum}${g?`<small>${g}</small>`:''}</div>`}).join('');
  let hours='<div class="hours">';for(let h=START+(START%2);h<=END;h+=2)hours+=`<span style="top:${pct(h)}%">${h}:00</span>`;hours+='</div>';
  let cols='';
  tage.forEach(d=>{const t=tagDaten(d);const heute=iso(d)===heuteIso;
   let c=`<div class="day ${heute?'today':''}">`;
   for(let h=START+1;h<END;h++)c+=`<div class="hl" style="top:${pct(h)}%"></div>`;
-  const evs=(t.termine||[]).filter(e=>e.art!=='essen'), meals=(t.termine||[]).filter(e=>e.art==='essen');
+  const sicht=(t.termine||[]).filter(e=>!aus.has(e.art));
+  const evs=sicht.filter(e=>e.art!=='essen'), meals=sicht.filter(e=>e.art==='essen');
   evs.forEach(e=>{c+=`<div class="ev" style="top:${pct(T(e.von))}%;height:${pct(T(e.bis))-pct(T(e.von))}%;background:var(--${e.art})"><b>${e.von}</b>${e.titel}</div>`});
   meals.forEach(m=>{const a=T(m.von),b=T(m.bis);const clash=evs.some(e=>T(e.von)<b&&T(e.bis)>a);const tit=m.titel+(m.verschoben?' ↷':'');
    c+=`<div class="meal ${clash?'':'wide'}" style="top:${pct(a)}%;height:${Math.max(pct(b)-pct(a),1.3)}%">${clash?'🍽':m.von+' '+tit}</div>`});
-  if((t.passtNicht||[]).length)c+=`<div class="pn">passt heute nicht: ${t.passtNicht.join(', ')}</div>`;
+  if((t.passtNicht||[]).length&&!aus.has('aufgabe'))c+=`<div class="pn">passt heute nicht: ${t.passtNicht.join(', ')}</div>`;
   const h=jetzt.getHours()+jetzt.getMinutes()/60;
   if(heute&&h>=START&&h<=END)c+=`<div class="now" style="top:${pct(h)}%"></div>`;
   c+='</div>';cols+=c});
@@ -91,12 +103,17 @@ async function laden(){
  catch(e){if(!D){const l=document.getElementById('leer');l.style.display='flex';l.textContent='Wochenplan konnte nicht geladen werden.'}}
  malen();
 }
-document.getElementById('legend').innerHTML=[['fest','Fest'],['einmal','Einmalig'],['training','Training'],['routine','Morgenroutine'],['essen','Essen'],['aufgabe','Aufgabe'],['weg','Weg']].map(([k,l])=>`<span><i style="background:var(--${k})"></i>${l}</span>`).join('');
+const ARTEN=[['fest','Fest'],['einmal','Einmalig'],['training','Training'],['routine','Morgenroutine'],['essen','Essen'],['aufgabe','Aufgabe'],['weg','Weg']];
+function legende(){document.getElementById('legend').innerHTML=ARTEN.map(([k,l])=>`<span data-k="${k}" class="${aus.has(k)?'aus':''}"><i style="background:var(--${k})"></i>${l}</span>`).join('')}
+legende();
+document.getElementById('legend').onclick=(e)=>{const s=e.target.closest('span');if(!s)return;const k=s.dataset.k;aus.has(k)?aus.delete(k):aus.add(k);merk('aus',[...aus]);legende();malen()};
+document.getElementById('vTag').onclick=()=>{ansicht='tag';merk('ansicht',ansicht);malen()};
+document.getElementById('vWoche').onclick=()=>{ansicht='woche';merk('ansicht',ansicht);malen()};
 document.getElementById('zur').onclick=()=>{versatz--;malen()};
 document.getElementById('vor').onclick=()=>{versatz++;malen()};
 document.getElementById('heute').onclick=()=>{versatz=0;malen()};
 let x0=null;document.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-document.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60){versatz+=dx<0?1:-1;malen()}},{passive:true});
+document.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60&&document.body.classList.contains('tag')){versatz+=dx<0?1:-1;malen()}},{passive:true});
 window.addEventListener('resize',malen);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){versatz=0;laden()}}); // beim Zurückkehren: heute + neue Daten
 laden(); setInterval(laden,5*60*1000); setInterval(malen,60*1000);
