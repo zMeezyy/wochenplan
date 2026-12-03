@@ -60,7 +60,7 @@ function tagDaten(d){const k=iso(d);return (D&&D.tage.find(t=>t.iso===k))||{iso:
 function malen(){
  if(!D)return;
  const eins=window.innerWidth<700; document.body.classList.toggle('eins',eins);
- const START=eins?7:6, END=eins?23:24;
+ const START=eins?6:6, END=eins?23:24;
  const T=(s)=>{const[h,m]=s.split(':').map(Number);return Math.min(Math.max(h+m/60,START),END)};
  const pct=(t)=>((t-START)/(END-START)*100);
  const jetzt=new Date(); const heuteIso=iso(jetzt);
