@@ -1,5 +1,5 @@
 {
- "stand": "Sa 00:04",
+ "stand": "So 00:01",
  "tage": [
   {
    "datum": "30.11.",
@@ -739,6 +739,21 @@
      "bis": "17:00",
      "titel": "Training Studio (Zeit flexibel)",
      "von": "16:00"
+    }
+   ]
+  },
+  {
+   "datum": "12.12.",
+   "ganztag": [],
+   "iso": "2026-12-12",
+   "name": "Sa",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "08:35",
+     "titel": "Morgenroutine",
+     "von": "08:15"
     }
    ]
   }
