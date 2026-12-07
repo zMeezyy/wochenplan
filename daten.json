@@ -1,5 +1,5 @@
 {
- "stand": "Mo 01:41",
+ "stand": "Di 00:00",
  "tage": [
   {
    "datum": "7.12.",
@@ -281,6 +281,57 @@
      "art": "fest",
      "bis": "22:05",
      "titel": "Wecker auf 06:25 stellen",
+     "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "14.12.",
+   "ganztag": [],
+   "iso": "2026-12-14",
+   "name": "Mo",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:00",
+     "titel": "Morgenroutine",
+     "von": "06:40"
+    },
+    {
+     "art": "weg",
+     "bis": "08:00",
+     "titel": "Weg",
+     "von": "07:30"
+    },
+    {
+     "art": "fest",
+     "bis": "10:00",
+     "titel": "Tutorium Einführung in die Soziologie",
+     "von": "08:00"
+    },
+    {
+     "art": "fest",
+     "bis": "11:45",
+     "titel": "Einführung in die Soziologie",
+     "von": "10:15"
+    },
+    {
+     "art": "fest",
+     "bis": "13:45",
+     "titel": "Sozialstrukturanalyse",
+     "von": "12:15"
+    },
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Kraft A (zuhause)",
+     "von": "15:00"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
     }
    ]
