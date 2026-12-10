@@ -1,5 +1,5 @@
 {
- "stand": "Mi 00:02",
+ "stand": "Do 10:10",
  "tage": [
   {
    "datum": "7.12.",
@@ -359,6 +359,63 @@
      "art": "fest",
      "bis": "22:05",
      "titel": "Wecker auf 06:40 stellen",
+     "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "16.12.",
+   "ganztag": [],
+   "iso": "2026-12-16",
+   "name": "Mi",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:15",
+     "titel": "Morgenroutine",
+     "von": "06:55"
+    },
+    {
+     "art": "weg",
+     "bis": "08:15",
+     "titel": "Weg",
+     "von": "07:45"
+    },
+    {
+     "art": "fest",
+     "bis": "09:45",
+     "titel": "Mathe 1",
+     "von": "08:15"
+    },
+    {
+     "art": "weg",
+     "bis": "12:45",
+     "titel": "Weg",
+     "von": "12:15"
+    },
+    {
+     "art": "fest",
+     "bis": "13:45",
+     "titel": "Statistik 1",
+     "von": "12:45"
+    },
+    {
+     "art": "fest",
+     "bis": "17:45",
+     "titel": "Informatik",
+     "von": "14:15"
+    },
+    {
+     "art": "training",
+     "bis": "19:20",
+     "titel": "Training Kraft B (zuhause)",
+     "von": "18:30"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
     }
    ]
