@@ -1,242 +1,6 @@
 {
- "stand": "So 00:05",
+ "stand": "Mo 02:35",
  "tage": [
-  {
-   "datum": "14.12.",
-   "ganztag": [],
-   "iso": "2026-12-14",
-   "name": "Mo",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "07:00",
-     "titel": "Morgenroutine",
-     "von": "06:40"
-    },
-    {
-     "art": "weg",
-     "bis": "08:00",
-     "titel": "Weg",
-     "von": "07:30"
-    },
-    {
-     "art": "fest",
-     "bis": "10:00",
-     "titel": "Tutorium Einführung in die Soziologie",
-     "von": "08:00"
-    },
-    {
-     "art": "fest",
-     "bis": "11:45",
-     "titel": "Einführung in die Soziologie",
-     "von": "10:15"
-    },
-    {
-     "art": "fest",
-     "bis": "13:45",
-     "titel": "Sozialstrukturanalyse",
-     "von": "12:15"
-    },
-    {
-     "art": "training",
-     "bis": "15:50",
-     "titel": "Training Kraft A (zuhause)",
-     "von": "15:00"
-    },
-    {
-     "art": "fest",
-     "bis": "22:05",
-     "titel": "Wecker zurück auf 07:00 stellen",
-     "von": "22:00"
-    }
-   ]
-  },
-  {
-   "datum": "15.12.",
-   "ganztag": [],
-   "iso": "2026-12-15",
-   "name": "Di",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "07:35",
-     "titel": "Morgenroutine",
-     "von": "07:15"
-    },
-    {
-     "art": "training",
-     "bis": "15:50",
-     "titel": "Training Athletik (zuhause)",
-     "von": "15:00"
-    },
-    {
-     "art": "fest",
-     "bis": "22:05",
-     "titel": "Wecker auf 06:40 stellen",
-     "von": "22:00"
-    }
-   ]
-  },
-  {
-   "datum": "16.12.",
-   "ganztag": [],
-   "iso": "2026-12-16",
-   "name": "Mi",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "07:15",
-     "titel": "Morgenroutine",
-     "von": "06:55"
-    },
-    {
-     "art": "weg",
-     "bis": "08:15",
-     "titel": "Weg",
-     "von": "07:45"
-    },
-    {
-     "art": "fest",
-     "bis": "09:45",
-     "titel": "Mathe 1",
-     "von": "08:15"
-    },
-    {
-     "art": "weg",
-     "bis": "12:45",
-     "titel": "Weg",
-     "von": "12:15"
-    },
-    {
-     "art": "fest",
-     "bis": "13:45",
-     "titel": "Statistik 1",
-     "von": "12:45"
-    },
-    {
-     "art": "fest",
-     "bis": "17:45",
-     "titel": "Informatik",
-     "von": "14:15"
-    },
-    {
-     "art": "training",
-     "bis": "19:20",
-     "titel": "Training Kraft B (zuhause)",
-     "von": "18:30"
-    },
-    {
-     "art": "fest",
-     "bis": "22:05",
-     "titel": "Wecker zurück auf 07:00 stellen",
-     "von": "22:00"
-    }
-   ]
-  },
-  {
-   "datum": "17.12.",
-   "ganztag": [],
-   "iso": "2026-12-17",
-   "name": "Do",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "07:35",
-     "titel": "Morgenroutine",
-     "von": "07:15"
-    },
-    {
-     "art": "fest",
-     "bis": "15:45",
-     "titel": "Statistik 1 (Zoom)",
-     "von": "14:15"
-    },
-    {
-     "art": "training",
-     "bis": "17:05",
-     "titel": "Training Athletik (zuhause)",
-     "von": "16:15"
-    }
-   ]
-  },
-  {
-   "datum": "18.12.",
-   "ganztag": [],
-   "iso": "2026-12-18",
-   "name": "Fr",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "07:35",
-     "titel": "Morgenroutine",
-     "von": "07:15"
-    },
-    {
-     "art": "fest",
-     "bis": "12:15",
-     "titel": "Mathe 1 (Zoom)",
-     "von": "10:00"
-    },
-    {
-     "art": "fest",
-     "bis": "12:44",
-     "titel": "Los zum Zug (Zug 12:44)",
-     "von": "12:15"
-    },
-    {
-     "art": "training",
-     "bis": "17:00",
-     "titel": "Training Studio (Zeit flexibel)",
-     "von": "16:00"
-    }
-   ]
-  },
-  {
-   "datum": "19.12.",
-   "ganztag": [],
-   "iso": "2026-12-19",
-   "name": "Sa",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "08:35",
-     "titel": "Morgenroutine",
-     "von": "08:15"
-    }
-   ]
-  },
-  {
-   "datum": "20.12.",
-   "ganztag": [
-    {
-     "art": "feiertag",
-     "titel": "4. Advent"
-    }
-   ],
-   "iso": "2026-12-20",
-   "name": "So",
-   "passtNicht": [],
-   "termine": [
-    {
-     "art": "routine",
-     "bis": "08:35",
-     "titel": "Morgenroutine",
-     "von": "08:15"
-    },
-    {
-     "art": "fest",
-     "bis": "22:05",
-     "titel": "Wecker auf 06:25 stellen",
-     "von": "22:00"
-    }
-   ]
-  },
   {
    "datum": "21.12.",
    "ganztag": [],
@@ -441,6 +205,27 @@
      "bis": "08:35",
      "titel": "Morgenroutine",
      "von": "08:15"
+    }
+   ]
+  },
+  {
+   "datum": "27.12.",
+   "ganztag": [],
+   "iso": "2026-12-27",
+   "name": "So",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "08:35",
+     "titel": "Morgenroutine",
+     "von": "08:15"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker auf 06:25 stellen",
+     "von": "22:00"
     }
    ]
   }
