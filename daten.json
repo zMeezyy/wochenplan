@@ -1,5 +1,5 @@
 {
- "stand": "Do 00:00",
+ "stand": "Fr 00:00",
  "tage": [
   {
    "datum": "21.12.",
@@ -307,6 +307,32 @@
      "bis": "22:05",
      "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "31.12.",
+   "ganztag": [
+    {
+     "art": "feiertag",
+     "titel": "Silvester"
+    }
+   ],
+   "iso": "2026-12-31",
+   "name": "Do",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:35",
+     "titel": "Morgenroutine",
+     "von": "07:15"
+    },
+    {
+     "art": "training",
+     "bis": "17:05",
+     "titel": "Training Athletik (zuhause)",
+     "von": "16:15"
     }
    ]
   }
