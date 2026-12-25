@@ -1,5 +1,5 @@
 {
- "stand": "Fr 00:00",
+ "stand": "Sa 00:02",
  "tage": [
   {
    "datum": "21.12.",
@@ -333,6 +333,32 @@
      "bis": "17:05",
      "titel": "Training Athletik (zuhause)",
      "von": "16:15"
+    }
+   ]
+  },
+  {
+   "datum": "1.1.",
+   "ganztag": [
+    {
+     "art": "feiertag",
+     "titel": "Neujahr"
+    }
+   ],
+   "iso": "2027-01-01",
+   "name": "Fr",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:35",
+     "titel": "Morgenroutine",
+     "von": "07:15"
+    },
+    {
+     "art": "training",
+     "bis": "17:00",
+     "titel": "Training Studio (Zeit flexibel)",
+     "von": "16:00"
     }
    ]
   }
