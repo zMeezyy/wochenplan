@@ -1,5 +1,5 @@
 {
- "stand": "Mo 00:04",
+ "stand": "Di 00:02",
  "tage": [
   {
    "datum": "28.12.",
@@ -166,6 +166,33 @@
      "art": "fest",
      "bis": "22:05",
      "titel": "Wecker auf 06:25 stellen",
+     "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "4.1.",
+   "ganztag": [],
+   "iso": "2027-01-04",
+   "name": "Mo",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:00",
+     "titel": "Morgenroutine",
+     "von": "06:40"
+    },
+    {
+     "art": "training",
+     "bis": "15:50",
+     "titel": "Training Kraft A (zuhause)",
+     "von": "15:00"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
     }
    ]
