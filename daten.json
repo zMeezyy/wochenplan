@@ -1,5 +1,5 @@
 {
- "stand": "Mi 00:56",
+ "stand": "Do 02:16",
  "tage": [
   {
    "datum": "28.12.",
@@ -220,6 +220,38 @@
      "art": "fest",
      "bis": "22:05",
      "titel": "Wecker auf 06:40 stellen",
+     "von": "22:00"
+    }
+   ]
+  },
+  {
+   "datum": "6.1.",
+   "ganztag": [
+    {
+     "art": "feiertag",
+     "titel": "Heilige Drei Könige"
+    }
+   ],
+   "iso": "2027-01-06",
+   "name": "Mi",
+   "passtNicht": [],
+   "termine": [
+    {
+     "art": "routine",
+     "bis": "07:15",
+     "titel": "Morgenroutine",
+     "von": "06:55"
+    },
+    {
+     "art": "training",
+     "bis": "19:20",
+     "titel": "Training Kraft B (zuhause)",
+     "von": "18:30"
+    },
+    {
+     "art": "fest",
+     "bis": "22:05",
+     "titel": "Wecker zurück auf 07:00 stellen",
      "von": "22:00"
     }
    ]
